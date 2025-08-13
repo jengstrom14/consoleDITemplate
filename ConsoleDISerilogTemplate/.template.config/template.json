@@ -1,0 +1,29 @@
+{
+  "author": "Jackson Engstrom",
+  "name": "Console Application with Dependency Injection and Serilog",
+  "description": "Conole application with a basic scaffold in place",
+  "identity": "jengstrom.ConsoleDISerilog.1.0",
+  "shortName": "consolediserilog",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "ConsoleDISerilogTemplate",
+  "symbols": {
+    "Framework": {
+      "type": "parameter",
+      "description": "The target framework for the project.",
+      "datatype": "choice",
+      "choices": [
+        {
+          "choice": "net8.0"
+        },
+        {
+          "choice": "net9.0"
+        }
+      ],
+      "defaultValue": "net9.0"
+    }
+  }
+}
+
